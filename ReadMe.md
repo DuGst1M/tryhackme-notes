@@ -16,3 +16,5 @@ Explored different career paths in cybersecurity and understood the responsibili
 Learned the core purpose of a Security Operations Center (SOC), explored the three pillars of People, Processes, and Technology, and understood the tiered analyst structure (Tier 1, Tier 2, and Tier 3) along with key tools like SIEM and EDR for monitoring, detecting, and responding to cyber threats.
 *RED TEAM FUNDAMENTALS*
 Learned the fundamentals of Red Teaming and how it differs from traditional penetration testing by simulating real-world adversaries, explored the core stages of a red team engagement (from reconnaissance and initial access to post-exploitation and reporting), and understood how Red, Blue, and Purple teams collaborate to improve overall security posture.
+*THE BROCHURE*
+Leraned how to work with pictures,and how to found the flags
