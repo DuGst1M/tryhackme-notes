@@ -1,1 +1,5 @@
-
+*NMAP live HOST DISCOVERY*
+I learned how to use Nmap to identify active hosts on a network before running port scans, including how it checks live targets across different network segments using ARP requests, 
+ICMP echo requests (ping), and TCP/UDP ping probes. I also learned how to control host discovery behavior with flags like -sn (ping scan without port scanning),
+-Pn (skip host discovery), and how to specify targets using IP ranges or CIDR notation.
+-PP (timestap) -PM (address mask) -PE (echo) al of this three commands used do discover hosts
