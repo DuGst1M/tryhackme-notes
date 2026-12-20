@@ -3,3 +3,22 @@ I learned how to use Nmap to identify active hosts on a network before running p
 ICMP echo requests (ping), and TCP/UDP ping probes. I also learned how to control host discovery behavior with flags like -sn (ping scan without port scanning),
 -Pn (skip host discovery), and how to specify targets using IP ranges or CIDR notation.
 -PP (timestap) -PM (address mask) -PE (echo) al of this three commands used do discover hosts
+*Metasploit:Introduction*
+From Metasploit: Introduction on TryHackMe, you learned:
+Metasploit Framework overview: What the framework is and its two main editions (open-source Framework vs. Pro).
+Main components & modules: The role of each module category:
+Auxiliary: Scanning, fuzzing, and sniffing tools.
+Encoders: Obfuscating payloads to evade signature-based detection.
+Evasion: Generating payloads designed to bypass antivirus software.
+Exploits: Code that takes advantage of a specific vulnerability.
+NOPs (No Operation): Padding used in buffer overflow attacks to keep payload execution reliable.
+Payloads: Code executed on the target after exploitation (singles, stagers, and stages).
+Post: Post-exploitation modules for gathering info and pivoting after gaining access.
+msfconsole basics: Launching the console and using core commands:
+search — find modules by keyword, CVE, or type.
+use — select a module.
+show options / info — inspect module details and required parameters.
+set / setg / unset — configure variables like RHOSTS, LHOST, LPORT, and PAYLOAD.
+exploit / run — execute the module (and -z to background the session).
+sessions — list and interact with active shells (sessions -i <ID>).
+Working with payloads: Choosing between bind vs. reverse shells, and staged vs. stageless payloads.
